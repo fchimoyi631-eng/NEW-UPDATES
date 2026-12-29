@@ -1,0 +1,6 @@
+{
+  "name": "KZ-EARN",
+  "description": "Manage live equities, ETFs, and crypto with real BNB Smart Chain (BEP20) deposits and 7 VIP daily return plans on KZ-EARN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

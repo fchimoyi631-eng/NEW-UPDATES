@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#090b0f" />
+    <title>NEPTO – Dashboard, BEP20 Treasury &amp; 50% Return Packages</title>
+    <meta
+      name="description"
+      content="Access your NEPTO Dashboard with verified BNB Smart Chain (BEP20) deposits & withdrawals, 2% referral rewards, and 9 fixed 50% return packages."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NEPTO" />
+    <meta property="og:title" content="NEPTO – Dashboard, BEP20 Treasury &amp; 50% Return Packages" />
+    <meta
+      property="og:description"
+      content="Access your NEPTO Dashboard with verified BNB Smart Chain (BEP20) deposits & withdrawals, 2% referral rewards, and 9 fixed 50% return packages."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NEPTO – Dashboard, BEP20 Treasury &amp; 50% Return Packages" />
+    <meta
+      name="twitter:description"
+      content="Access your NEPTO Dashboard with verified BNB Smart Chain (BEP20) deposits & withdrawals, 2% referral rewards, and 9 fixed 50% return packages."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          if (window.localStorage.getItem('luna-theme') === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-100 text-zinc-900 dark:bg-[#090b0f] dark:text-zinc-100 antialiased selection:bg-lime-400/30 selection:text-lime-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
